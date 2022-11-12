@@ -13,7 +13,7 @@ EasyDatapackAPI.registerCustomAdder(adder -> {
 });
 ```
 
-But it's boring! That item does nothing! Well you're right, that' why there are some modifiers for the builder which you can find [here](https://github.com/ImDaBigBoss/EasyDatapack/blob/master/api/src/main/java/com/github/imdabigboss/easydatapack/api/items/CustomItem.java) inside the sub-class `Builder`.
+But it's boring! That item does nothing! Well you're right, that' why there are some modifiers for the builder which you can find [here](https://imdabigboss.github.io/EasyDatapack/javadoc/com/github/imdabigboss/easydatapack/api/items/CustomItem.Builder.html#method.summary).
 
 ## Examples
 
@@ -104,7 +104,7 @@ EasyDatapackAPI.registerCustomAdder(adder -> {
 });
 ```
 
-All the tool modifiers can be found [here](https://github.com/ImDaBigBoss/EasyDatapack/blob/master/api/src/main/java/com/github/imdabigboss/easydatapack/api/items/CustomToolItem.java) inside the sub-class `Builder`. Most of them are the same as the generic custom item modifiers.
+All the tool specific modifiers can be found [here](https://imdabigboss.github.io/EasyDatapack/javadoc/com/github/imdabigboss/easydatapack/api/items/CustomToolItem.Builder.html#method.summary).
 
 ## Examples
 

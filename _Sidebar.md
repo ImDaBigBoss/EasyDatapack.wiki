@@ -8,3 +8,4 @@ User guides:
     - [Generic](https://github.com/ImDaBigBoss/EasyDatapack/wiki/Custom-item-registration#generic-custom-item)
     - [Tools](https://github.com/ImDaBigBoss/EasyDatapack/wiki/Custom-item-registration#custom-tools)
     - [Hats](https://github.com/ImDaBigBoss/EasyDatapack/wiki/Custom-item-registration#custom-hats)
+  - [Recipes](https://github.com/ImDaBigBoss/EasyDatapack/wiki/Custom-recipe-registration)

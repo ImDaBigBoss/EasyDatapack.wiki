@@ -11,7 +11,7 @@ First of all, you're going to need to add the API to your Maven pom or Gradle fi
 <dependency>
   <groupId>com.github.imdabigboss.easydatapack</groupId>
   <artifactId>api</artifactId>
-  <version>1.0</version>
+  <version>1.1</version>
   <scope>provided</scope>
 </dependency>
 ```

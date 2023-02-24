@@ -2,7 +2,7 @@
 
 User guides:
 - Quick starts
-  - [PaperMC](https://github.com/ImDaBigBoss/EasyDatapack/wiki/Quick-start---PaperMC)
+  - [PaperMC](https://github.com/ImDaBigBoss/EasyDatapack/wiki/Quick-start:-PaperMC)
 - Component registration
   - [Items](https://github.com/ImDaBigBoss/EasyDatapack/wiki/Custom-item-registration)
     - [Generic](https://github.com/ImDaBigBoss/EasyDatapack/wiki/Custom-item-registration#generic-custom-item)

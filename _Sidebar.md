@@ -9,3 +9,4 @@ User guides:
     - [Tools](https://github.com/ImDaBigBoss/EasyDatapack/wiki/Custom-item-registration#custom-tools)
     - [Hats](https://github.com/ImDaBigBoss/EasyDatapack/wiki/Custom-item-registration#custom-hats)
   - [Recipes](https://github.com/ImDaBigBoss/EasyDatapack/wiki/Custom-recipe-registration)
+  - [Blocks](https://github.com/ImDaBigBoss/EasyDatapack/wiki/Custom-block-registration)

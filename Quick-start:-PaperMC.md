@@ -1,7 +1,7 @@
 ## Prerequisites
 
 * Before you can do anything, you need a basic PaperMC plugin setup. If you need help with that, read [the PaperMC](https://docs.papermc.io/paper/dev/project-setup) and [the Spigot](https://www.spigotmc.org/wiki/spigot-plugin-development/) documentation.
-* Download the latest version of the backend plugin from [the releases page](https://github.com/ImDaBigBoss/EasyDatapack/releases) and add it to your server.
+* Download the latest version of the backend plugin from the [releases page](https://github.com/ImDaBigBoss/EasyDatapack/releases) and add it to your server.
 
 ## Adding the API as a dependency
 
@@ -15,7 +15,7 @@ First of all, you're going to need to add the API to your Maven pom or Gradle fi
   <scope>provided</scope>
 </dependency>
 ```
-Please note that the version will probably not be up to date. So check [this page](https://github.com/ImDaBigBoss?tab=packages&repo_name=EasyDatapack) to get the current version.
+Please note that the version will probably not be up to date. You can check the [the releases page](https://github.com/ImDaBigBoss/EasyDatapack/releases) to get the current version number.
 
 Next comes setting the backend as a dependency for your plugin, add `depend: [EasyDatapack]` to your plugin's `plugin.yml` file.
 
